@@ -32,3 +32,9 @@ The text and image inputs are sent to the configured API service. Use a credenti
 
 - `t.py` — CustomTkinter interface and chat-completions requests.
 - `requirements.txt` — Python dependencies.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
